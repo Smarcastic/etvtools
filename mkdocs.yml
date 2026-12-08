@@ -1,0 +1,7 @@
+site_name: etvtools
+site_description: Eclipse timing variations of eclipsing binaries from TESS, ASAS-SN and SuperWASP
+repo_url: https://github.com/Smarcastic/etvtools
+nav:
+  - Home: index.md
+  - Method: method.md
+  - API: api.md

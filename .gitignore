@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.egg-info/
+build/
+dist/
+site/
+.pytest_cache/
+*.png
+JOSS_ELIGIBILITY.md
+EXPLAINER.md
