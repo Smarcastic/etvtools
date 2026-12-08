@@ -2,6 +2,7 @@
 
 [![tests](https://github.com/Smarcastic/etvtools/actions/workflows/tests.yml/badge.svg)](https://github.com/Smarcastic/etvtools/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24981818.svg)](https://doi.org/10.5281/zenodo.24981818)
 
 **Eclipse timing variations (ETVs) of eclipsing binaries from TESS, ASAS-SN and SuperWASP.**
 
@@ -32,7 +33,7 @@ pip install -e ".[test]"
 pytest
 ```
 
-Python ≥ 3.9 with numpy, scipy, matplotlib and astropy.
+Python ≥ 3.10 with numpy, scipy, matplotlib and astropy.
 
 ## Quick start
 
@@ -74,7 +75,7 @@ See [`docs/`](docs/index.md) for the full guide and API.
 
 ## Citing
 
-If you use `etvtools`, please cite the software through its Zenodo DOI (see [`CITATION.cff`](CITATION.cff)). For the method, please also cite the survey paper (Damugatla 2026, submitted to OEJV).
+If you use `etvtools`, please cite the software: Damugatla, S. R. 2026, etvtools v0.1.0, Zenodo, [doi:10.5281/zenodo.24981818](https://doi.org/10.5281/zenodo.24981818) (see [`CITATION.cff`](CITATION.cff)). For the method, please also cite the survey paper (Damugatla 2026, submitted to OEJV).
 
 ## AI assistance
 
